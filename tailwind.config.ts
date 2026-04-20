@@ -1,26 +1,31 @@
-import type { Config } from "tailwindcss";
+import type { Config } from 'tailwindcss'
 
 const config: Config = {
   content: [
-    "./pages/**/*.{js,ts,jsx,tsx,mdx}",
-    "./components/**/*.{js,ts,jsx,tsx,mdx}",
-    "./app/**/*.{js,ts,jsx,tsx,mdx}",
+    './pages/**/*.{js,ts,jsx,tsx,mdx}',
+    './components/**/*.{js,ts,jsx,tsx,mdx}',
+    './app/**/*.{js,ts,jsx,tsx,mdx}',
   ],
   theme: {
     extend: {
       fontFamily: {
-        cairo: ["Cairo", "sans-serif"],
+        sans: ['var(--font-cairo)', 'Cairo', 'sans-serif'],
       },
       colors: {
-        brand: {
-          blue: "#005B9A",
-          "blue-dark": "#003D6B",
-          "blue-light": "#E8F4FF",
-          gold: "#C8A84B",
+        gold: {
+          DEFAULT: '#C9A96E',
+          light: '#DFC48F',
+          dark: '#A8803E',
         },
+        navy: {
+          DEFAULT: '#0A1628',
+          light: '#122040',
+        },
+        cream: '#F8F4EE',
       },
     },
   },
   plugins: [],
-};
-export default config;
+}
+
+export default config
